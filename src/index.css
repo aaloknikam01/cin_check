@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
+
+@theme {
+  --font-sans: 'Geist Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --color-ink: #192839;
+  --color-body: #465362;
+  --color-muted: #5c6977;
+  --color-line: #e2e6eb;
+  --color-line-strong: #868f9b;
+  --color-canvas: #f7f8fa;
+
+  /* The accent. Changing these three values recolours every control. */
+  --color-accent: #1d4ed8;
+  --color-accent-strong: #1a3fae;
+  --color-accent-soft: #eef3fe;
+
+  --color-valid: #0d6a3d;
+  --color-valid-soft: #e7f5ed;
+  --color-invalid: #b0251d;
+  --color-invalid-soft: #fdefed;
+  --color-notice: #855000;
+  --color-notice-soft: #fdf4e3;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: white;
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}

@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+*.log
+*.tsbuildinfo
+.DS_Store
+.vercel
+.env*
+FINAL_REPORT.md
+DEMO_NOTES.md
+SUBMISSION_CHECKLIST.md
