@@ -4,7 +4,7 @@ A web page for [FileSure](https://www.filesure.in/) that checks and decodes Indi
 
 It checks format only, in the browser. It does not confirm that a company or LLP exists in MCA records, and it sends nothing to a server.
 
-**Status:** ready to deploy. Not deployed yet.
+**Live site:** <https://aaloknikam01.github.io/cin_check/>
 
 ## Features
 
